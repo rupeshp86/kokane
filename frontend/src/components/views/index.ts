@@ -1,0 +1,13 @@
+export { OverviewView } from "./OverviewView";
+export { MyDayView } from "./MyDayView";
+export { TasksView } from "./TasksView";
+export { CalendarView } from "./CalendarView";
+export { ClientsView } from "./ClientsView";
+export { MattersView } from "./MattersView";
+export { ProceedingsView } from "./ProceedingsView";
+export { DocumentsView } from "./DocumentsView";
+export { DiscussionsView } from "./DiscussionsView";
+export { FinanceView } from "./FinanceView";
+export { PropertiesView } from "./PropertiesView";
+export { ReportsView } from "./ReportsView";
+export { AdministrationView } from "./AdministrationView";

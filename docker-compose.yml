@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: kokane-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: kokane_practice
+      POSTGRES_USER: kokane
+      POSTGRES_PASSWORD: kokane
+    ports:
+      - "5432:5432"
+    volumes:
+      - kokane_postgres_data:/var/lib/postgresql/data
+      - ./backend/schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+
+volumes:
+  kokane_postgres_data:
